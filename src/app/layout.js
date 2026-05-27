@@ -33,7 +33,7 @@ export const metadata = {
     description:
       "حلول متكاملة في التوريدات الصناعية والمقاولات العامة.",
 
-    url: "https://yourwebsite.com",
+    url: "https://el-marinaforsupplies.vercel.app/",
 
     siteName: "شركة المارينا",
 
