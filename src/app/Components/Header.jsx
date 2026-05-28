@@ -20,7 +20,7 @@ function Header() {
 
 
   return (
-    <nav className={`z-1000  px-6 md:px-12 lg:px-24 xl:px-40 ${menuOpen && "bg-white" } py-4 flex items-center justify-between relative`}>
+    <nav className={`z-1000  px-6 md:px-12 lg:px-24 xl:px-40 ${menuOpen && "bg-white"} py-4 flex items-center justify-between relative`}>
 
       <img src="/El-Marina-Logo.png" className="max-w-17" />
 
@@ -35,7 +35,7 @@ function Header() {
           منتجاتنا
         </Link>
         <Link href="#about" className="px-4 py-1.5 rounded-full text-sm transition-colors font-bold   ">
-          عنا
+          معلومات عنا
         </Link>
         <Link href="#ourClients" className="px-4 py-1.5 rounded-full text-sm transition-colors font-bold  ">
           عملائنا
@@ -69,11 +69,12 @@ function Header() {
             منتجاتنا
           </Link>
           <Link href="#about" className="px-4 py-1.5 rounded-full text-sm transition-colors font-bold   ">
-            عنا
+            معلومات عنا
           </Link>
           <Link href="#ourClients" className="px-4 py-1.5 rounded-full text-sm transition-colors font-bold  ">
             عملائنا
           </Link>
+
 
           <hr className="text-zinc-200" />
 

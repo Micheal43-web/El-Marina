@@ -16,7 +16,7 @@ function HeroSec() {
 
         <div className='flex flex-col gap-8 items-start'>
           <h1 className='text-6xl md:text-7xl font-black leading-tight'>
-            شركة المارينا
+           El-Marina Company <span className='text-3xl text-nowrap'>For Supplies</span>
           </h1>
 
           <span className='text-3xl md:text-5xl font-bold leading-tight '>

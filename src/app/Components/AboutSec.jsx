@@ -8,7 +8,7 @@ function AboutSec() {
     <>
       <div id='about' className='flex flex-col gap-10 lg:flex-row justify-between px-8 md:px-20 mt-30'>
         <div className='flex flex-col items-center md:items-start gap-10'>
-          <h1 className='text-4xl md:text-5xl font-bold '>عنا</h1>
+          <h1 className='text-4xl md:text-5xl font-bold '>About Us</h1>
           <span className='text-zinc-600 text-xl text-center md:text-start max-w-100'>
             شركة المارينا للتوريدات المتخصصة في توريدات مكافحة الحريق، طلمبات وصناديق حريق، أنظمة الحريق، الغلايات البخار، غلايات الزيت، المبادل الحراري والتكييف المركزي. نخدم الشركات، المصانع، البنوك والقرى السياحية.
           </span>

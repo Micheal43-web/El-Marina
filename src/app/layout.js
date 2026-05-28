@@ -23,9 +23,11 @@ export const metadata = {
     "مواسير",
     "غلايات",
     "مقاولات عامة",
-    "شركة المارينا",
+    "شركة المارينا للتوريدات",
     "توريدات هندسية",
-    "شركات مقاولات في مصر"
+    "شركات مقاولات في مصر",
+    "شركة المارينا للمقاولات",
+    "El-Marina For Supplies"
   ],
   openGraph: {
     title: "شركة المارينا للتوريدات والمقاولات",
@@ -33,7 +35,7 @@ export const metadata = {
     description:
       "حلول متكاملة في التوريدات الصناعية والمقاولات العامة.",
 
-    url: "https://el-marinaforsupplies.vercel.app/",
+    url: "https://yourwebsite.com",
 
     siteName: "شركة المارينا",
 
